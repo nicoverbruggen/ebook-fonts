@@ -206,7 +206,7 @@ _**Nico's Note**: If you're looking for a font that reminds you of [Palatino](ht
 
 <img src="./examples/extra/NV-Caslon.png" width='400px'/>
 
-**NV Caslon** is a version of [Libre Caslon Text](https://github.com/thundernixon/Libre-Caslon) by Impallari Type. Regular and Italic use weight 450 for slightly more contrast on E Ink. Bold and Bold Italic use the original weight 700. Line spacing follows the NV preset. OFL licensed.
+**NV Caslon** is a version of [Libre Caslon Text](https://github.com/thundernixon/Libre-Caslon) by Impallari Type. Regular and Italic use weight 450 for slightly more contrast on E Ink. Bold and Bold Italic use the original weight 700. Glyphs are scaled down 6% to bring the apparent size closer to the other reading fonts. Line spacing follows the NV preset. OFL licensed.
 
 ### NV Castoro
 
