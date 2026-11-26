@@ -8,6 +8,7 @@ All notable changes to this collection. Versions are the collection's own; see `
 
 | Font | Collection | Change | Details |
 |---|---|---|---|
+| NV Garamond | Core | 👌 Updated | Regular and Italic now use weight 450, with the same 10% glyph enlargement, line spacing, and `fi` kerning fix. |
 | NV Caslon | Extra | ✅ Added | Based on Libre Caslon Text 2.000, with Regular and Italic at weight 450, both bold styles at 700, and adjusted line spacing. |
 | NV Lodestar | Extra | ✅ Added | Based on Cooper Hewitt (Chester Jenkins, 2014), the typeface of the Cooper Hewitt Smithsonian Design Museum. |
 | Libron | Core | 👌 Updated | Updated to Libron 0.32, with revised outlines, spacing and kerning, improved combining accents, small caps and old-style figures, completed fractions, and no-op hints for e-readers. |

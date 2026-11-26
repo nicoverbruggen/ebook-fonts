@@ -86,7 +86,7 @@ _**Note**: Charis is slightly thicker than Cartisse, and has broader language su
 
 <img src="./examples/core/NV-Garamond.png" width='400px'/>
 
-**NV Garamond** is an EB Garamond variant that contains a bunch of tweaks, mostly related to glyph sizes. This version is about 10% optically larger than EB Garamond, which, with an adjusted line height, makes it ideal for reading on Kobo devices.
+**NV Garamond** is a version of EB Garamond with a 10% glyph enlargement and adjusted line height. Regular and Italic use weight 450 for more contrast on E Ink. Lining figures are the default, and the `fi` kerning fix improves spacing when ligatures are disabled.
 
 > You can also find the original version of EB Garamond [on Google Web Fonts](https://fonts.google.com/specimen/EB+Garamond/about). EB Garamond was designed by Octavio Pardo and Georg Duffner, and created as an open source revival of Claude Garamont's original design, based on the Berner specimen. You can learn more about the project [here](http://www.georgduffner.at/ebgaramond/). It is available under the [OFL license](https://openfontlicense.org/).
 
