@@ -202,6 +202,12 @@ _**Nico's Note**: If you're looking for a font that reminds you of [Palatino](ht
 
 **NV Cardo** is a version of [Cardo](https://github.com/ryanfb/Cardo) with 20% spacing and has been renamed so you can keep the original Cardo installed side-by-side as well. Bold Italic is a synthetic weight. OFL licensed.
 
+### NV Caslon
+
+<img src="./examples/extra/NV-Caslon.png" width='400px'/>
+
+**NV Caslon** is a version of [Libre Caslon Text](https://github.com/thundernixon/Libre-Caslon) by Impallari Type. Regular and Italic use weight 450 for slightly more contrast on E Ink. Bold and Bold Italic use the original weight 700. Line spacing follows the NV preset. OFL licensed.
+
 ### NV Castoro
 
 <img src="./examples/extra/NV-Castoro.png" width='400px'/>

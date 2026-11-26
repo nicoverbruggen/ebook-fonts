@@ -85,6 +85,7 @@ FAMILY_ORDER: dict[str, list[str]] = {
         "NV Appleton",
         "NV Basker",
         "NV Cardo",
+        "NV Caslon",
         "NV Castoro",
         "NV Charis Literacy",
         "NV Clara",
