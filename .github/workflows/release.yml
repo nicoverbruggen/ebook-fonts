@@ -21,7 +21,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      # Tags on main are stable; tags anywhere else (e.g. trunk) ship as
+      # Tags on main are stable; tags anywhere else (e.g. develop) ship as
       # pre-releases.
       - name: Determine release type
         id: release_type

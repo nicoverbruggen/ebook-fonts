@@ -27,6 +27,8 @@ Two separate concepts, easy to conflate:
 
 ## Releases
 
+Start work on `develop` and integrate completed changes into `main`.
+
 Both forges release on tag push, and the two workflows are deliberate mirrors of each other, so change one and change the other:
 
 - `.github/workflows/release.yml` → github.com
@@ -35,7 +37,7 @@ Both forges release on tag push, and the two workflows are deliberate mirrors of
 Rules that hold on both:
 
 - **Publishing is automatic** (`draft: false`). Pushing a tag ships it to the world with no manual gate, so the tree must be right *before* tagging.
-- **A tag reachable from `main` is a stable release; a tag anywhere else (e.g. `trunk`) is a pre-release.** Decided by `git merge-base --is-ancestor <tag> origin/main`. This needs `fetch-depth: 0` on checkout and `git` in the build image; without either, the check cannot work.
+- **A tag reachable from `main` is a stable release; a tag anywhere else (e.g. `develop`) is a pre-release.** Decided by `git merge-base --is-ancestor <tag> origin/main`. This needs `fetch-depth: 0` on checkout and `git` in the build image; without either, the check cannot work.
 - **Fail rather than guess.** If the branch check can't resolve `origin/main`, or `VERSION` is empty, the release fails. A mislabelled release is worse than a failed run.
 
 ## The manifest
@@ -47,7 +49,7 @@ Rules that hold on both:
 - **`FAMILY_ORDER` is the source of truth for ordering**, and mirrors the order the README presents fonts in. It is intentionally guarded in both directions: the build fails if a font on disk is missing from it, or if it lists a family that no longer ships. Do not defeat these guards: they are what keeps a new or dropped font from silently landing in the wrong place.
 - `ARCHIVES` duplicates the zip names from the workflow's "Create zip files" step. CI passes `--archive-dir /tmp`, which asserts every zip the manifest links to actually exists, so renaming the zips on one side only fails the release instead of publishing dead URLs. Keep passing it.
 
-`FAMILY_ORDER` travels with the commit, so in CI it always matches the tag being built. Generating a manifest for an *older* tag is therefore a one-off: check out that tag's tree and use its own README order, because trunk's `FAMILY_ORDER` describes trunk, and running it against an older tree will (correctly) trip the guards.
+`FAMILY_ORDER` travels with the commit, so in CI it always matches the tag being built. Generating a manifest for an *older* tag is therefore a one-off: check out that tag's tree and use its own README order, because the `FAMILY_ORDER` on `develop` describes the current development tree, and running it against an older tree will (correctly) trip the guards.
 
 ## Check the Reserved Font Name before naming a font
 
