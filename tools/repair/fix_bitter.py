@@ -29,7 +29,7 @@ from fontTools.ttLib import TTFont
 
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_FONT_DIR = REPO_ROOT / "fonts" / "core"
+DEFAULT_FONT_DIR = REPO_ROOT / "fonts" / "extra"
 STYLES = ("Regular", "Italic", "Bold", "BoldItalic")
 ITALIC_DONORS = {
     "Italic": "Regular",

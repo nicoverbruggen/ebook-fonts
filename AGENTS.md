@@ -74,6 +74,8 @@ If an RFN exists, the font needs a genuinely different name; ask rather than inv
 
 Only the *primary* name records must be free of the reserved name: family, full name, PostScript name, unique ID and typographic family. The `copyright` and `trademark` records **must keep** the original notice, RFN declaration and all. NV Castoro and NV Zilla Slab both retain their upstreams' trademark lines, and that is correct.
 
+Amaron and Libron are reserved font names. The author reserves the exclusive use of these names for modified versions in this collection in this repository only. If you fork the ebook-fonts collection and modify either font, you must give the modified font a new name.
+
 One accepted exception: **Sourcerer** contains Adobe's reserved `Source`. That is a deliberate call by the repo owner on the grounds that Sourcerer is a word in its own right. Do not "fix" it, and do not use it as precedent for a new font.
 
 ## The README is a source of truth, and it drifts

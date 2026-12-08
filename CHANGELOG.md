@@ -8,6 +8,7 @@ All notable changes to this collection. Versions are the collection's own; see `
 
 | Font | Collection | Change | Details |
 |---|---|---|---|
+| Amaron | Core | ✅ Added | Version 0.26. |
 | NV Garamond | Core | 👌 Updated | Regular and Italic now use weight 450, with the same 10% glyph enlargement, line spacing, and `fi` kerning fix. |
 | NV Caslon | Extra | ✅ Added | Based on Libre Caslon Text 2.000, with Regular and Italic at weight 450, both bold styles at 700, glyphs scaled down 6%, and adjusted line spacing. |
 | NV Lodestar | Extra | ✅ Added | Based on Cooper Hewitt (Chester Jenkins, 2014), the typeface of the Cooper Hewitt Smithsonian Design Museum. |
@@ -19,7 +20,7 @@ All notable changes to this collection. Versions are the collection's own; see `
 | NV Publica Wide | Extra | 👌 Updated | Added synthetic Bold and Bold Italic styles using restrained FreeType outline emboldening. |
 | NV Radley | Extra | ✅ Added | Based on Radley 1.003 by Vernon Adams, enlarged 10% with adjusted line height. Adds synthetic Bold and Bold Italic using FreeType outline emboldening, with corrected PANOSE weights. |
 | NV Wittgenstein | Extra | ✅ Added | Based on Wittgenstein 1.500 by Jörg Drees, with adjusted line height and all four styles at the original glyph size. |
-| NV Bitter | Core | 👌 Updated | Uses Medium and Medium Italic for Regular and Italic, giving body text more weight. Bold styles, line spacing, and the small caps and ligature fixes are unchanged. |
+| NV Bitter | Core to Extra | 👌 Moved | Uses Medium and Medium Italic for Regular and Italic, giving body text more weight. Bold styles, line spacing, and the small caps and ligature fixes are unchanged. |
 | Sourcerer | Core | 👌 Updated | Corrected PANOSE weight to Bold in the Bold and Bold Italic source fonts, matching their OS/2 weight class of 700. |
 | NV Garamontio | Extra | ✅ Added | Based on Garamontio 1.315, Michele Casanova's fork of EB Garamond, with less slanted italics and expanded small caps support. Scaled up 10% with line spacing to match NV Garamond, which remains in Core. |
 

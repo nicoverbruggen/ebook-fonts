@@ -18,6 +18,7 @@ EXTRA_DEST = REPO_ROOT / "fonts" / "extra"
 
 CORE_RELEASES = {
     "Libron": "https://github.com/nicoverbruggen/libron/releases/download/v0.32/Libron.zip",
+    "Amaron": "https://github.com/nicoverbruggen/amaron/releases/download/v0.26/Amaron.zip",
     "Cartisse": "https://github.com/nicoverbruggen/cartisse/releases/download/v2.4/Cartisse.zip",
     "Sourcerer": "https://github.com/nicoverbruggen/sourcerer/releases/download/v1.4/Sourcerer.zip",
 }

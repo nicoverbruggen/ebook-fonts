@@ -64,12 +64,12 @@ ARCHIVES = {
 FAMILY_ORDER: dict[str, list[str]] = {
     "core": [
         "Libron",
+        "Amaron",
         "Sourcerer",
         "Cartisse",
         "NV Charis",
         "NV Garamond",
         "NV Jost",
-        "NV Bitter",
         "NV Legible Next",
         "NV Palatium",
     ],
@@ -84,6 +84,7 @@ FAMILY_ORDER: dict[str, list[str]] = {
         "NV Andada",
         "NV Appleton",
         "NV Basker",
+        "NV Bitter",
         "NV Cardo",
         "NV Caslon",
         "NV Castoro",
